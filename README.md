@@ -72,7 +72,7 @@ Hi, I'm **Rizky Nur Ramadhan** — a vocational software engineering student (**
 
 <div data-importer="stats" align="center">
   <img src="https://streak-stats.demolab.com?user=RizkyNurRamadhan&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="260" alt="streak graph" />
-  <img data-importer="image" height="240" src="https://i.imgflip.com/65efzo.gif" alt="gif" />
+  <img data-importer="image" height="200" src="https://i.imgflip.com/65efzo.gif" alt="gif" />
 </div>
 
 ### ⚡ My Contribution Activity
