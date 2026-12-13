@@ -65,34 +65,32 @@
 ###
 
 <div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://count.getloli.com/@:RizkyNurRamadhan?theme=3d-num&padding=9&scale=1.1&align=top&pixelated=1&darkmode=auto"  />
+  <img data-importer="profile-views" src="https://count.getloli.com/@:RizkyNurRamadhan?theme=3d-num&padding=9&scale=1.1&align=top&pixelated=1&darkmode=auto" alt="profile views" />
 </div>
 
 ###
 
 <br clear="both">
 
-<img data-importer="image" align="right" height="267" src="https://i.imgflip.com/65efzo.gif"  />
+<img data-importer="image" align="right" height="267" src="https://i.imgflip.com/65efzo.gif" alt="gif" />
 
 ###
 
 <div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=RizkyNurRamadhan&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://raw.githubusercontent.com/RizkyNurRamadhan/RizkyNurRamadhan/trophy-output/trophy.svg?theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
+  <img src="https://streak-stats.demolab.com?user=RizkyNurRamadhan&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph" />
+  <img src="https://raw.githubusercontent.com/RizkyNurRamadhan/RizkyNurRamadhan/trophy-output/trophy.svg?theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph" />
 </div>
 
 ###
 
 <picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RizkyNurRamadhan/RizkyNurRamadhan/pacman-output/galaga-contribution-graph-dark.svg?game=galaga">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RizkyNurRamadhan/RizkyNurRamadhan/pacman-output/galaga-contribution-graph.svg?game=galaga">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/RizkyNurRamadhan/RizkyNurRamadhan/pacman-output/galaga-contribution-graph.svg?game=galaga">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RizkyNurRamadhan/RizkyNurRamadhan/pacman-output/galaga-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RizkyNurRamadhan/RizkyNurRamadhan/pacman-output/galaga-contribution-graph.svg">
+  <img alt="contribution graph" src="https://raw.githubusercontent.com/RizkyNurRamadhan/RizkyNurRamadhan/pacman-output/galaga-contribution-graph.svg">
 </picture>
 
 ###
 
 <div data-importer="border">
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=156&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&rotate=0&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
+  <img style="width: 100%;" src="https://capsule-render.vercel.app/api?type=waving&height=156&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&rotate=0&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient" alt="footer banner" />
 </div>
-
-###
