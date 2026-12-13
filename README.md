@@ -60,18 +60,18 @@
 
 ### My Profile Views
 
-<div data-importer="profile-views">
+<div data-importer="profile-views" align="center">
   <img data-importer="profile-views" src="https://count.getloli.com/@:RizkyNurRamadhan?theme=3d-num&padding=9&scale=1.1&align=top&pixelated=1&darkmode=auto" alt="profile views" />
 </div>
 
-<h3 align="center">My GitHub Stats</h3>
+<h3>My GitHub Stats</h3>
 
 <div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=RizkyNurRamadhan&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="260" alt="streak graph" />
-  <img data-importer="image" height="260" src="https://i.imgflip.com/65efzo.gif" alt="gif" />
+  <img src="https://streak-stats.demolab.com?user=RizkyNurRamadhan&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="267" alt="streak graph" />
+  <img data-importer="image" height="255" src="https://i.imgflip.com/65efzo.gif" alt="gif" />
 </div>
 
-<h3 align="center">My Contribution Activity</h3>
+<h3>My Contribution Activity</h3>
 
 <div align="center">
   <picture data-importer="pacman">
