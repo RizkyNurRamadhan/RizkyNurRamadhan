@@ -83,6 +83,9 @@ Hi, I'm **Rizky Nur Ramadhan** — a vocational software engineering student (**
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RizkyNurRamadhan/RizkyNurRamadhan/pacman-output/galaga-contribution-graph.svg">
     <img alt="contribution graph" src="https://raw.githubusercontent.com/RizkyNurRamadhan/RizkyNurRamadhan/pacman-output/galaga-contribution-graph.svg">
   </picture>
+
+
+  <img data-importer="snake" src="https://raw.githubusercontent.com/RizkyNurRamadhan/RizkyNurRamadhan/snake-output/snake.svg" alt="Snake animation" />
 </div>
 
 <div data-importer="border">
